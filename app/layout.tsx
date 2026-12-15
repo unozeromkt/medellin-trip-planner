@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Sora, Inter } from "next/font/google";
 import "./globals.css";
+import { GoogleTagManager } from "@/components/analytics/GoogleTagManager";
 import { AppProviders } from "@/components/providers/AppProviders";
 import { SITE_URL, SITE_NAME } from "@/lib/seo";
 
@@ -67,6 +68,7 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col font-body bg-background text-foreground">
         <AppProviders>{children}</AppProviders>
+        <GoogleTagManager />
       </body>
     </html>
   );
